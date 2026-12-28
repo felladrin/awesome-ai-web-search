@@ -38,8 +38,18 @@ Copy an existing row of the same table. Sort rows by date, ascending; on the sam
 Every date links to a dated source that names the product itself.
 
 - Open-source software, in any table: the first commit of the repository (the commit with no parent).
-- Closed-source software: the earliest dated source that shows the capability that qualifies it. That can be the makers' announcement (blog post, Show HN, Product Hunt, press release), a Wayback Machine capture, or the npm or PyPI publish of the official SDK (the first version that has the capability). A waitlist or early-access page doesn't count.
+- Closed-source software: the earliest of these dates that shows the capability that qualifies it:
+  - the makers' announcement: a blog post, a changelog entry, Show HN, Product Hunt, or a press release;
+  - the first Wayback Machine capture of the official website;
+  - the first npm or PyPI version of the official SDK that has the capability.
+- Check only these sources, then stop. A waitlist or early-access page doesn't count.
 - Don't use a marketplace listing record, a third-party review, or an undated page.
+
+## Reviewing a pull request
+
+- Judge the row only by the rules in this file. Earlier pull requests can follow older rules.
+- Check the date only against the sources in Date sources.
+- Report each rule the row breaks, with its evidence. End with a verdict: merge, change, or close.
 
 ## Pull requests
 
