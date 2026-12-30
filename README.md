@@ -145,7 +145,7 @@ The list is organized as a timeline, containing software that support the follow
 | [2026-01-27](https://www.yahooinc.com/press/introducing-yahoo-scout-a-new-ai-answer-engine)                                                                    | [Yahoo Scout](https://scout.yahoo.com/)                |
 | [2026-07-28](https://www.producthunt.com/products/getaskai/launches)                                                                                           | [GetAskAI](https://getaskai.com/)                      |
 | [2026-09-23](https://news.ycombinator.com/item?id=49812270)                                                                                                    | [Ceptile](https://www.ceptile.com/)                    |
-| [2026-12-29](https://www.npmjs.com/package/@automatio-ai/ai-sdk/v/1.0.0)                                                                                       | [Automatio](https://automatio.ai/)                     |
+| [2026-12-01](https://substack.automatio.ai/p/i-closed-the-old-automatio-yesterday)                                                                             | [Automatio](https://automatio.ai/)                     |
 
 ## Tools for AI Agents
 
